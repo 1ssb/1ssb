@@ -1,4 +1,4 @@
-## Subhransu S. Bhattacharjee (Rudra)
+## Subhransu S. Bhattacharjee
 
 AI PhD candidate at the **Australian National University** (expected 2027), working on
 generative, multimodal, and evaluation systems for decision-making under uncertainty.
